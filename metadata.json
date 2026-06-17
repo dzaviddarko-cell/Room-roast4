@@ -1,0 +1,6 @@
+{
+  "name": "AI Room Roaster",
+  "description": "AI-powered room roaster that humorously roasts your room's photos with custom voices and levels of roast!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
